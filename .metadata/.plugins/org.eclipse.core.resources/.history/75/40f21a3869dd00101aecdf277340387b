@@ -1,0 +1,15 @@
+package Operators;
+
+public class prog4 {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		double usage=1.7;
+		double limit=(90 * 2)/100;
+		String pop = usage>=limit?"Alert":"NO Alert! , Enjoy";
+		System.out.println(pop);
+		
+
+	}
+
+}

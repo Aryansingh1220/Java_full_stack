@@ -1,0 +1,14 @@
+package hasaRelation;
+
+public class Principle {
+	String name;
+	public Principle() {
+		System.out.println("Principle appointed");
+	}
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}
